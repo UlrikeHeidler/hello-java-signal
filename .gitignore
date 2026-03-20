@@ -1,0 +1,11 @@
+.blackduck
+.bridge
+.classpath
+.codesight
+.idea
+.project
+.settings
+.vs
+coverity.yml
+signal_errors.json
+target
